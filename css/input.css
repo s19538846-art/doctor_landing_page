@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@font-face{
+    font-family: Sora;
+    src: url(../fonts/Sora-Bold.ttf);
+    font-weight: 700;
+}
+@font-face{
+    font-family: Sora;
+    src: url(../fonts/Sora-Medium.ttf);
+    font-weight: 500;
+}
+@font-face{
+    font-family: Sora;
+    src: url(../fonts/Sora-Regular.ttf);
+    font-weight: 400;
+}
+@font-face{
+    font-family: Poppins;
+    src: url(../fonts/Poppins-Regular.ttf);
+    font-weight: 400;
+}
+@font-face{
+    font-family: Poppins;
+    src: url(../fonts/Poppins-Medium.ttf);
+    font-weight: 500;
+}
+@font-face{
+    font-family: Poppins;
+    src: url(../fonts/Poppins-Bold.ttf);
+    font-weight: 700;
+}
+@font-face{
+    font-family: Poppins;
+    src: url(../fonts/Poppins-SemiBold.ttf);
+    font-weight: 600;
+}
+@font-face{
+    font-family: Poppins;
+    src: url(../fonts/Poppins-LightItalic.ttf);
+    font-weight: 300;
+    font-style: italic;
+}
+.wrapper{
+    font-family: Poppins;
+}
+.haeder{
+    font-family: Sora;
+}
+.button-primary{
+    background: linear-gradient(96deg, #3A8EF6 -10.84%, #6F3AFA 196.74%);
+    padding: 16px 28px;
+    border-radius: 100px;
+    box-shadow: 0 8px 23px 0 rgba(65, 132, 247, 0.24);
+    color: #FFF;;
+    font-size: 18px;
+    font-weight: 600;
+}
+.button-secondary{
+    background: #FFF;
+    padding: 16px 28px;
+    border-radius: 100px;
+    box-shadow: 0 8px 23px 0 rgba(65, 132, 247, 0.24);
+    color: #3A8EF6; 
+    font-size: 18px;
+    font-weight: 600;
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Doctor landing page</title>
+  </head>
+  <body>
+       <div class="wrapper">
+        <section class="bg-[#F2F7FF] rounded-2xl">
+          <haeder class="haeder max-w-7xl m-auto py-5 px-4 flex items-center justify-between ">
+              <a href="#">
+                <img src="./images/icons/brand.svg" alt="brand" class="w-28" />
+              </a>
+
+            <input type="checkbox" id="menu-toggle" class="hidden peer" />
+            <label
+            for="menu-toggle"
+            class="flex flex-col gap-1 cursor-pointer md:hidden z-50"
+            >
+            <span
+              class="w-6 h-0.5 bg-gray-700 transition-all peer-checked:rotate-45 peer-checked:translate-y-1.5"
+            ></span>
+            <span
+              class="w-6 h-0.5 bg-gray-700 transition-all peer-checked:opacity-0"
+            ></span>
+            <span
+              class="w-6 h-0.5 bg-gray-700 transition-all peer-checked:-rotate-45 peer-checked:-translate-y-1.5"
+            ></span>
+            </label>
+
+            <nav class="flex flex-col md:flex-row items-center gap-6 md:gap-10 text-center absolute md:static left-0 top-0 w-full md:w-auto bg-white md:bg-transparent p-6 md:p-0 transition-all duration-300 translate-y-[-100%] peer-checked:translate-y-0 md:translate-y-0 shadow-md md:shadow-none z-40">
+              <a href="#" class="text-gray-600 hover:text-blue-500 transition-all">Home</a
+              >
+              <a href="#" class="text-gray-600 hover:text-blue-500 transition-all">About</a
+              >
+              <a href="#" class="text-gray-600 hover:text-blue-500 transition-all">Services</a
+              >
+              <a href="#" class="text-gray-600 hover:text-blue-500 transition-all">Contact</a
+              >
+
+              <a
+                href="#"
+                class="px-3 py-2 rounded-full bg-blue-500 inline-flex items-center gap-1 text-white"
+              >
+                <img
+                  src="./images/icons/message-circle.svg"
+                  alt="message-icon"
+                  class="w-4 h-4"
+                />
+                <span>Book Now</span>
+              </a>
+            </nav>
+          </haeder>
+          <div class="flex flex-col-reverse md:flex-row items-center justify-between max-w-7xl m-auto py-5">
+            <div class="flex flex-col gap-6 max-w-md w-full">
+              <div class="flex flex-col gap-2">
+                <h3 class="text-[#00BFA5] text-2xl">Dr. Matthew Anderson</h3>
+                <h1 class="text-[#031432] text-5xl font-bold">
+                  A dedicated doctor you can trust
+                </h1>
+                <p class="text-gray-400">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                  Elementum eget vel, nunc nulla feugiat. Metus ut.
+                </p>
+              </div>
+              <a
+                href="#"
+                class="max-w-max px-3 py-2 rounded-full bg-blue-500 inline-flex items-center gap-1 text-white"
+              >
+                <img class="" src="./images/icons/message-circle.svg" alt="message-icon" />
+                <span>Book an appointment</span>
+              </a>
+            </div>
+            <div class="max-w-2xl">
+              <img class="w-full" src="./images/dr.png" alt="hero" />
+            </div>
+          </div>
+        </section>
+       <section
+        class="flex flex-col md:flex-row md:-mt-14 items-center justify-center gap-7 mt-5"
+      >
+        <div
+          class="flex items-start gap-2 bg-linear-to-t from-[#65A8FB] to-[#1678F2] p-3 text-white rounded-xl max-w-sm"
+        >
+          <img src="./images/icons/clock.svg" alt="clock-icon" />
+          <div class="flex flex-col gap-1">
+            <h3 class="text-lg font-bold">24 hour service</h3>
+            <p class="text-sm opacity-80">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex items-start gap-2 bg-linear-to-t from-[#65A8FB] to-[#1678F2] p-3 text-white rounded-xl max-w-sm"
+        >
+          <img src="./images/icons/check-circle.svg" alt="clock-icon" />
+          <div class="flex flex-col gap-1">
+            <h3 class="text-lg font-bold">24 hour service</h3>
+            <p class="text-sm opacity-80">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+          </div>
+        </div>
+        <div
+          class="flex items-start gap-2 bg-linear-to-t from-[#65A8FB] to-[#1678F2] p-3 text-white rounded-xl max-w-sm"
+        >
+          <img src="./images/icons/Medical Symbol.svg" alt="clock-icon" />
+          <div class="flex flex-col gap-1">
+            <h3 class="text-lg font-bold">24 hour service</h3>
+            <p class="text-sm opacity-80">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+          </div>
+        </div>
+      </section>
+        <main class="main">
+          <section class="flex flex-col md:flex-row items-center justify-between py-5 max-w-7xl m-auto pt-[218px] pb-[199px]">
+            <div class="flex flex-col justify-between items-start  md:flex-row md:justify-start md:items-center md:gap-[124px] " >
+              <div><img class="w-full" src="./images/doctor.png" alt=""></div>
+              <div class="content flex flex-col items-start gap-[14px] max-w-[485px] ">
+                <h3 class="text-[#00BFA5]  text-[22px] font-medium">About me</h3>
+                <h2 class="text-[#031432] text-[32px] font-semibold" >A dedicated doctor with the core mission to help</h2>
+                <p class="text-[#6C87AE] text-[16px] font-normal">orem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidun.</p>
+                <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+              </div>
+            </div>
+            </section>
+            <section class="text-[#F2F7FF] bg-[#F2F7FF] relative pt-[140px]" > 
+              <div class="flex flex-col-reverse justify-between items-start md:flex-row md:justify-start md:items-center max-w-7xl m-auto py-5">
+                <div class="flex flex-col justify-between items-start gap-[12px] max-w-[485px]">
+                  <h3 class="text-[#00BFA5] text-[22px] font-medium">Services</h3>
+                  <h2 class="text-[#031432] text-[32px] font-semibold">Experienced in multiple medical practices</h2>
+                  <p class="text-[#6C87AE] text-[16px] font-normal">orem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.</p>
+                  <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+                </div>
+                <div class="">
+                  <img class="" src="./images/icons/services.png" alt="">
+                </div>
+              </div>
+            </section>
+            <section class="bg-[#F2F7FF] pt-[112px]">
+                <div class="max-w-7xl m-auto grid grid-cols-1 md:grid md:grid-cols-3 md:grid-rows-2 gap-[36px]">
+                  <div class="bg-[#FFF] p-[32px] rounded-3xl">
+                    <img src="./images/icons/02 - Semiología.png" alt="">
+                    <h3 class="text-[24px] text-[#000000] font-medium">General</h3>
+                    <p>Lorem ipsum dolor sit amet, consete tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+                    <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+                  </div>
+                  <div class="bg-[#FFF] p-[32px] rounded-3xl">
+                    <img src="./images/icons/icon1.png" alt="">
+                    <h3 class="text-[24px] text-[#000000] font-medium">Pediatrics</h3>
+                    <p>Lorem ipsum dolor sit amet, consete tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+                    <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+                  </div>
+                  <div class="bg-[#FFF] p-[32px] rounded-3xl">
+                    <img src="./images/icons/Rectangle 1080.png" alt="">
+                    <h3 class="text-[24px] text-[#000000] font-medium">Nutritional</h3>
+                    <p>Lorem ipsum dolor sit amet, consete tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+                    <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+                  </div>
+                  <div class="bg-[#FFF] p-[32px] rounded-3xl">
+                    <img src="./images/icons/healthy copia (1).png" alt="">
+                    <h3 class="text-[24px] text-[#000000] font-medium">Cardiology</h3>
+                    <p>Lorem ipsum dolor sit amet, consete tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+                    <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+                  </div>
+                  <div class="bg-[#FFF] p-[32px] rounded-3xl">
+                    <img src="./images/icons/00 - Ciencias Básicas.png" alt="">
+                    <h3 class="text-[24px] text-[#000000] font-medium">Ophthalmology</h3>
+                    <p>Lorem ipsum dolor sit amet, consete tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+                    <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+                  </div>               
+                  <div class="bg-[#FFF] p-[32px] rounded-3xl">
+                    <img src="./images/icons/ambulance copia.png" alt="">
+                    <h3 class="text-[24px] text-[#000000] font-medium">Orthopedics</h3>
+                    <p>Lorem ipsum dolor sit amet, consete tur adipiscing elit aliquet iTristique id nibh lobortis nunc</p>
+                    <button class="button-primary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img src="./images/icons/whatsapp.svg" alt="">Book an Appointment</button>
+                  </div>
+              </div>
+            </section>
+            <section class="max-w-7xl m-auto flex flex-col justify-center items-center pt-[148px] relative">
+              <h3 class="text-[#00BFA5] text-[22px] font-medium pb-[13px]">Book an appointment</h3>
+              <div class="py-[64px] px-[64px] rounded-4xl bg-linear-to-t from-[#65A8FB] to-[#1678F2]  flex flex-col justify-center items-center max-w-7xl m-auto mb-[213px]">
+                <h2 class="text-[#ffff] text-[32px] font-semibold">Schedule a virtual or presential appointment today</h2>
+                <p class="text-[#ffff] text-[16px] font-normal max-w-[676px] text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.</p>
+                <button class="button-secondary flex flex-row justify-center items-center gap-[8px] mt-[20px]"><img class="" src="./images/icons/whatsapp-blue.svg" alt="">Book an Appointment</button>
+              </div>
+                <h3 class="text-[#00BFA5] text-[22px] font-medium pb-[18px] " >Why Dr. Matthew Anderson?</h3>
+                <div class="relative">
+                  <img src="./images/icons/Rectangle 1075.png" alt="">
+                </div>
+                <div class="absolute md:left-150 md:bottom-90 ">
+                  <img class="sm:-w-5" src="./images/icons/play.svg" alt="">
+                </div>
+                <div class="max-w-[843px] flex flex-col justify-center items-center gap-[12px]">
+                  <h2 class="text-[#031432] text-[32px] font-semibold">A dedicated doctor with the core mission to help</h2>
+                  <p class="text-[#6C87AE] text-[16px] font-normal text-center">orem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidun.</p>
+                </div>
+            </section>
+            <section class="flex flex-col md:flex-row justify-between gap-6 max-w-[940px] m-auto pt-[60px] pb-[164px]">
+              <div class="flex flex-row justify-center items-center gap-3 rounded-xl  bg-linear-to-t from-[#65A8FB] to-[#1678F2] px-7 py-4">
+                <img src="./images/icons/clock.svg" alt="">
+                <span class="text-[18px] font-bold text-white">+15 years of experience</span>
+              </div>
+              <div class="flex flex-row justify-center items-center gap-3 rounded-xl  bg-linear-to-t from-[#65A8FB] to-[#1678F2] px-7 py-4">
+                <img src="./images/icons/check-circle.svg" alt="">
+                <span class="text-[18px] font-bold text-white">Urgent 24 hour service</span>
+              </div>
+              <div class="flex flex-row justify-center items-center gap-3 rounded-xl  bg-linear-to-t from-[#65A8FB] to-[#1678F2] px-7 py-4">
+                <img src="./images/icons/Medical Symbol.svg" alt="">
+                <span class="text-[18px] font-bold text-white">High quality care</span>
+              </div>
+            </section>
+            <section class="bg-[#F2F7FF] flex flex-col justify-center items-center ">
+              <div class="flex flex-col justify-center items-center gap-4 pt-[124px] max-w-[676px] text-center">
+                <h2 class="text-[#031432] text-[32px] font-semibold">What our great customers say about Dr. Matthew Anderson</h2>
+                <p class="text-[#6C87AE] text-[16px] font-normal">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+              </div>
+              <div class="grid grid-cols-1 grid-rows-1 md:grid-cols-2 md:grid-rows-2 gap-7 pt-15 pb-[148px]">
+                <div class="flex flex-col items-start justify-between gap-2 bg-white rounded-4xl px-4.5 py-7 max-w-[402px]">
+                  <p class="text-[#031432] text-[16px] font-light  ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                  <div class="flex flex-row justify-between gap-2 items-start">
+                    <img src="./images/icons/review_1.svg" alt="">
+                    <div>
+                      <h3 class="text-[18px] font-medium text-[#00BFA5]">Samy White</h3>
+                      <p class="text-[#6C87AE] text-[12px] font-normal">Cardiology Patient</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col items-start justify-between gap-2 bg-white rounded-4xl px-4.5 py-7 max-w-[402px]">
+                  <p class="text-[#031432] text-[16px] font-light  ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                  <div class="flex flex-row justify-between gap-2 items-start">
+                    <img src="./images/icons/review_2.svg" alt="">
+                    <div>
+                      <h3 class="text-[18px] font-medium text-[#00BFA5]">Arthur Northon</h3>
+                      <p class="text-[#6C87AE] text-[12px] font-normal">Nutrion Patient</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col items-start justify-between gap-2 bg-white rounded-4xl px-4.5 py-7 max-w-[402px]">
+                  <p class="text-[#031432] text-[16px] font-light  ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                  <div class="flex flex-row justify-between gap-2 items-start">
+                    <img src="./images/icons/review_3.svg" alt="">
+                    <div>
+                      <h3 class="text-[18px] font-medium text-[#00BFA5]">Kevin Smith</h3>
+                      <p class="text-[#6C87AE] text-[12px] font-normal">Orthopedics Patient</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col items-start justify-between gap-2 bg-white rounded-4xl px-4.5 py-7 max-w-[402px]">
+                  <p class="text-[#031432] text-[16px] font-light  ">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                  <div class="flex flex-row justify-between gap-2 items-start">
+                    <img src="./images/icons/review_4.svg" alt="">
+                    <div>
+                      <h3 class="text-[18px] font-medium text-[#00BFA5]">Amanda Jackson</h3>
+                      <p class="text-[#6C87AE] text-[12px] font-normal">Ophthalmology Patient</p>
+                    </div>
+                  </div>
+                </div>     
+              </div>
+            </section>
+        </main>
+        <footer class="bg-[#1678F2]  text-white">
+          <div class="max-w-7xl m-auto flex flex-col gap-5 md:flex-row justify-between items-start pt-[64px] pb-20">
+            <div class="flex flex-col justify-between items-start gap-6 ">
+              <div>
+                <a href=""><img src="./images/icons/brand_footer.svg" alt=""></a>
+                <p class="text-[16px] font-light">8 W. South St.Buford, GA 30518
+                  5Briarwood LaneVienna, VA 22180 RER
+                </p>
+              </div>
+              <div class="flex flex-row justify-between gap-8">
+                <img src="./images/icons/youtube.svg" alt="">
+                <img src="./images/icons/facebook.png" alt="">
+                <img src="./images/icons/whatsapp.png" alt="">
+              </div>
+            </div>
+            <div class="flex flex-col justify-between items-start gap-6">
+             <h3 class="text-xl font-semibold">Company Info</h3>
+             <div class="flex flex-col justify-between items-start gap-4 text-[16px] font-normal opacity-80">
+              <a href="">About</a>
+              <a href="">Services</a>
+              <a href="">Blog</a>             
+             </div>
+            </div>
+            <div class="flex flex-col justify-between items-start gap-6">
+              <h3 class="text-xl font-semibold">Book Now</h3>
+              <a class="text-[16px] font-normal opacity-80" href="">Appointment</a>
+            </div>
+            <div class="flex flex-col justify-between items-start gap-6">
+              <h3 class="text-xl font-semibold">Contact</h3>
+              <div class="flex flex-col justify-between items-start gap-4 text-[16px] font-normal opacity-80">
+                <p>+1 123456789</p>
+                <p>remmcal@mail.com</p>
+                <p>Phone: +1 12345678</p>
+              </div>
+            </div>
+          </div>
+          <div class="">
+            <hr class="opacity-60 my-15">
+            <p class=" text-center text-[16px] font-normal opacity-80">© Doctor all rights 2023 - Designed by remmcal</p>        
+          </div>
+        </footer>
+      </div>
+  </body>
+</html>
